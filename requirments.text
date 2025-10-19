@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+prophet
+cmdstanpy
+statsmodels
+pystan==2.19.1.1
